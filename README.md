@@ -71,12 +71,19 @@ Images will download automatically.
 - Chromium generally handles filename renaming better.
 - File names in posts with single image or GIF may break in some browsers. This will be fixed separately later.
 
+Note: Use the latest release (v2.3.0) to download the files with proper filenames and extensions. This release should solve the file renaming issues in most of the popular browsers.
+
 ## Older Versions
 
-Previous stable builds are available in the [Releases](https://github.com/MalwareCreater/Reddit-Image-Downloader-PRO/releases/tag/v2.1.1) section.
+Previous stable builds are available in the [Releases](https://github.com/MalwareCreater/Reddit-Image-Downloader-PRO/releases) section.
 
 ## Changelog
 
+### v2.3.0
+- Fixed cross-origin filename issues and .jfif extension bug on Windows. This release should save files with proper filenames and extensions in almost all browsers.
+- Improved gallery downloads so images don't fail or get blocked.
+- Stopped Ctrl+Q from accidentally triggering browser shortcuts.
+  
 ### v2.2.0
 - Added support for `old.reddit`
 - GIFs from single media posts and galleries can be downloaded in `.mp4` format, which is much smaller than the actual gif file (roughly 15x-20x reduction in file size)
@@ -125,7 +132,7 @@ Users are responsible for complying with Reddit's Terms of Service and applicabl
 
 Do not use this project for large-scale scraping or redistribution of copyrighted content.
 
-The author is not responsible for misuse of this software.
+The author is not responsible for the misuse of this software.
 
 ## License
 
