@@ -2,7 +2,7 @@
 // @name         Reddit Gallery Downloader PRO min
 // @namespace    reddit.tools.pro
 // @version      2.3.0
-// @description  Press Ctrl+Q to Download Reddit images, galleries, and GIFs with exact filenames
+// @description  Press Ctrl+Q to Download Reddit images, galleries, and GIFs with sequential filenames
 // @homepageURL  https://github.com/MalwareCreater/Reddit-Image-Downloader-PRO
 // @source       https://github.com/MalwareCreater/Reddit-Image-Downloader-PRO/
 // @updateURL    https://raw.githubusercontent.com/MalwareCreater/Reddit-Image-Downloader-PRO/main/reddit-image-downloader-pro.min.user.js
@@ -13,7 +13,6 @@
 // @grant        GM_download
 // @grant        GM_xmlhttpRequest
 // @connect      reddit.com
-// @connect      https://reddit.com
 // @connect      https://reddit.com
 // @connect      redd.it
 // @connect      i.redd.it
