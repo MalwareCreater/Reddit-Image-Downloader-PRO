@@ -79,6 +79,10 @@ Previous stable builds are available in the [Releases](https://github.com/Malwar
 
 ## Changelog
 
+### v2.4.0
+- Downloads now grab the original uncompressed PNG/JPG files instead of Reddit's low-quality compressed previews, preserving full resolution and colors.
+- If an original image link isn't available, the script automatically falls back to the standard Reddit image so downloads never fail.
+
 ### v2.3.0
 - Fixed cross-origin filename issues and .jfif extension bug on Windows. This release should save files with proper filenames and extensions in almost all browsers.
 - Improved gallery downloads so images don't fail or get blocked.
