@@ -79,6 +79,13 @@ Previous stable builds are available in the [Releases](https://github.com/Malwar
 
 ## Changelog
 
+### v2.5.0
+- Fixed a bug where images and galleries posted directly to user profiles (/user/...) failed to download.
+- Automatically converts standard PNG and WebP images to .jpg while keeping file quality high.
+  - Checks if an image has a transparent background before converting—if transparency is found, it asks whether you want to convert to JPG or keep the original transparent file.
+  - Easy ON/OFF Toggle: Switch auto-conversion on (1) or off (0) anytime right from the Tampermonkey extension menu (or via the setting at the top of the script).
+- `@namespace` value has been changed from `reddit.tools.pro` to `https://github.com/MalwareCreater` so delete the old installation before updating.
+
 ### v2.4.0
 - Downloads now grab the original uncompressed PNG/JPG files instead of Reddit's low-quality compressed previews, preserving full resolution and colors.
 - If an original image link isn't available, the script automatically falls back to the standard Reddit image so downloads never fail.
